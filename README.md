@@ -122,7 +122,6 @@ Our vision is to help businesses work smarter through intelligent systems, strea
 #### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,cs,php,html,css&theme=dark&perline=9" alt="Programming Languages"/>
-
 <br/>
 
 #### ⚙️ Frameworks, Databases & Developer Tools
