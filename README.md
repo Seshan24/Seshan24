@@ -42,7 +42,7 @@
 - 🎓 ***Education:** BSc (Hons) Computer Science with Artificial Intelligence*
 - 🏫 ***University:** NIBM - Coventry University*
 - 🚀 ***Startup:** Co-Founder @ Zen AI*
-- 🤖 ***Focus:** AI, Automation & Robotics *
+- 🤖 ***Focus:** AI, Automation & Robotics*
 - 🧠 ***Learning:** LLMs, RAG, AI Agents & Machine Learning*
 - 💻 ***Building:** AI-powered applications and business solutions*
 - 🌍 ***Location:** Sri Lanka*
