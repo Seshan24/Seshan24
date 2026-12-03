@@ -35,19 +35,19 @@
 
 ### Hello World! I'm Seshan 👋
 
-I'm **Seshan Rodrigo**, an aspiring AI developer, automation enthusiast, and **Co-Founder of Zen AI**.
+*I'm **Seshan Rodrigo**, an aspiring AI developer, automation enthusiast, and **Co-Founder of Zen AI**.*
 
-I'm passionate about developing intelligent software, experimenting with AI technologies, and creating practical solutions for real-world problems.
+*I'm passionate about developing intelligent software, experimenting with AI technologies, and creating practical solutions for real-world problems.*
 
-- 🎓 **Education:** BSc (Hons) Computer Science with Artificial Intelligence
-- 🏫 **University:** NIBM - Coventry University
-- 🚀 **Startup:** Co-Founder @ Zen AI
-- 🤖 **Focus:** AI, Automation & Software Development
-- 🧠 **Learning:** LLMs, RAG, AI Agents & Machine Learning
-- 💻 **Building:** AI-powered applications and business solutions
-- 🌍 **Location:** Sri Lanka
-- 💬 **Ask me about:** AI, Python & Automation
-- ⚡ **Nickname:** Sesh
+- 🎓 ***Education:** BSc (Hons) Computer Science with Artificial Intelligence*
+- 🏫 ***University:** NIBM - Coventry University*
+- 🚀 ***Startup:** Co-Founder @ Zen AI*
+- 🤖 ***Focus:** AI, Automation & Software Development*
+- 🧠 ***Learning:** LLMs, RAG, AI Agents & Machine Learning*
+- 💻 ***Building:** AI-powered applications and business solutions*
+- 🌍 ***Location:** Sri Lanka*
+- 💬 ***Ask me about:** AI, Python & Automation*
+- ⚡ ***Nickname:** Sesh*
 
 </td>
 <td width="43%" align="center">
@@ -103,11 +103,11 @@ I'm passionate about developing intelligent software, experimenting with AI tech
 
 ### 🧠 Zen AI — Intelligence Meets Automation
 
-**Building smarter workflows. Creating better business solutions.**
+***Building smarter workflows. Creating better business solutions.***
 
-At **Zen AI**, we're focused on exploring the power of artificial intelligence and automation to solve real business challenges.
+*At **Zen AI**, we're focused on exploring the power of artificial intelligence and automation to solve real business challenges.*
 
-Our vision is to help businesses work smarter through intelligent systems, streamlined processes, and innovative software solutions.
+*Our vision is to help businesses work smarter through intelligent systems, streamlined processes, and innovative software solutions.*
 
 `AI INTEGRATION` · `BUSINESS AUTOMATION` · `CUSTOM SOFTWARE` · `INTELLIGENT WORKFLOWS`
 
@@ -146,7 +146,7 @@ Our vision is to help businesses work smarter through intelligent systems, strea
 
 ### `> ls featured_projects/` 💻
 
-A collection of my projects covering **Artificial Intelligence, Automation, Software Engineering, and Desktop Applications**.
+*A collection of my projects covering **Artificial Intelligence, Automation, Software Engineering, and Desktop Applications**.*
 
 | Project | Description | Technologies |
 |:---|:---|:---|
@@ -220,7 +220,7 @@ A collection of my projects covering **Artificial Intelligence, Automation, Soft
 
 <div align="center">
 
-**Let's connect, collaborate, and build something meaningful!**
+***Let's connect, collaborate, and build something meaningful!***
 
 <br/>
 
@@ -242,7 +242,7 @@ A collection of my projects covering **Artificial Intelligence, Automation, Soft
 
 <br/><br/>
 
-### ✨ Build with Purpose. Automate with Intelligence. ✨
+### ✨ *Build with Purpose. Automate with Intelligence.* ✨
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:0EA5E9&height=120&section=footer" width="100%" alt="Footer"/>
 
